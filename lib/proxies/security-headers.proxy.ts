@@ -14,7 +14,7 @@ export function applySecurityHeaders(
 
   response.headers.set(
     "Permissions-Policy",
-    "camera=(), microphone=(), geolocation=(), interest-cohort=()"
+    "camera=(), microphone=(), geolocation=()"
   )
 
   if (isProd) {

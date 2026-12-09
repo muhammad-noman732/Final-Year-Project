@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { DM_Sans, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import Script from 'next/script'
 
 const dmSans = DM_Sans({
   variable: "--font-dm-sans",
@@ -99,7 +98,6 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${dmSans.variable} ${geistMono.variable} font-sans antialiased bg-background min-h-[100dvh] text-foreground`}>
-          <Script src="https://scripts.simpleanalyticscdn.com/latest.js"  />
         <StoreProvider>
           <ThemeApplier />
           {children}
